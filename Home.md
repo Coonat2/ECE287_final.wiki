@@ -23,7 +23,7 @@ Low Pass and high pass filters are filters that only allow lower or higher frequ
 
 ![](https://github.com/Coonat2/ECE287_final/blob/master/lowhigh_ideal.png)
 
-                      Figure 1 - Amplitude vs angular frequency of Low pass and High pass filters.
+Figure 1 - Amplitude vs angular frequency of Low pass and High pass filters.
 
 All pass filters use a common algorithm to achieve the desired results. Coefficients are placed in front of each stored bit of information and then divided by the total number of bits. 
 
@@ -31,9 +31,14 @@ All pass filters use a common algorithm to achieve the desired results. Coeffici
 
 These coefficients were determined using an online program Tfilter. The expected results of the filters along with the coefficients that were generated are shown in figure 2 and 3 below. It is important to note that the program recommended using a minimum 32 data points to produce a quality filter but the DE2-115 can not handle multiplication on that scale.  
 
-                                Figure 2: Low Pass Filter response and coefficients
+![](https://github.com/Coonat2/ECE287_final/blob/master/Low_Pass_coefficients.png)
 
-                                Figure 3: High Pass Filter response and coefficients
+Figure 2: Low Pass Filter response and coefficients
+
+![](https://github.com/Coonat2/ECE287_final/blob/master/High_Pass_coefficients.png)
+
+Figure 3: High Pass Filter response and coefficients
+
 Next, an FIR filter was implemented. The FIR filter used was a moving average filter. It follows a similar algorithm as the low pass and high pass except that it doesn’t have any coefficients. It simply averages the current data point with the eight that came before it, reducing spikes in volume. This filter is especially helpful at reducing background noise as it partially eliminates large jumps in amplitude that aren’t consistent with quality audio. The figure below shows an unfiltered signal in blue, and the same signal after passing through an FIR filter. 
 
 
