@@ -20,7 +20,7 @@ For each new bit of information that enters per clock cycle, the bits are shifte
 
 
 Low Pass and high pass filters are filters that only allow lower or higher frequencies through, respectively. Using a frequency generator as the audio source demonstrates the effect quite well, whereas using music, the effects aren’t as easily recognized. For the low pass filter the bass and percussion will seem amplified with other components seeming diminished. In contrast, the high pass filter will have the exact opposite, the treble will stand out most and the bass will be greatly reduced. 
-
+                                                              ![](https://github.com/Coonat2/ECE287_final/blob/master/lowhigh_ideal.png)
                       Figure 1 - Amplitude vs angular frequency of Low pass and High pass filters.
 
 All pass filters use a common algorithm to achieve the desired results. Coefficients are placed in front of each stored bit of information and then divided by the total number of bits. 
