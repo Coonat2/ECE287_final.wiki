@@ -40,18 +40,18 @@ Next, an FIR filter was implemented. The FIR filter used was a moving average fi
 The fourth and Final filter was a Comb Filter.  A Comb filter subtracts a previous data point with the current one to produce constructive and destructive interference. The effects vary with varying frequency as shown below. Based on our 8 bit delay, and our sampling rate, we saw the constructive and destructive tendencies shown in the figure below.
 
 
-                          Figure 5 - Rough example of a comb filter’s behavior with varying frequency 
+                        Figure 5 - Rough example of a comb filter’s behavior with varying frequency 
 
 
 # DEMONSTRATION
 
-https://www.youtube.com/watch?v=wuuyLi4-LKc
+https://www.youtube.com/watch?v=wuuyLi4-LKc - Low Pass Filter
 
-https://www.youtube.com/watch?v=RyXpwoTPhI0
+https://www.youtube.com/watch?v=RyXpwoTPhI0 - High Pass Filter
 
-https://www.youtube.com/watch?v=bKye7WEFXHs
+https://www.youtube.com/watch?v=bKye7WEFXHs - Moving Average Filter
 
-https://www.youtube.com/watch?v=CuGZKikNu5c
+https://www.youtube.com/watch?v=CuGZKikNu5c - Comb Filter
 
 # CONCLUSION
 
