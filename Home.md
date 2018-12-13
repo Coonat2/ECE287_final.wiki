@@ -45,6 +45,14 @@ The fourth and Final filter was a Comb Filter.  A Comb filter subtracts a previo
 
 # DEMONSTRATION
 
+https://www.youtube.com/watch?v=wuuyLi4-LKc
+
+https://www.youtube.com/watch?v=RyXpwoTPhI0
+
+https://www.youtube.com/watch?v=bKye7WEFXHs
+
+https://www.youtube.com/watch?v=CuGZKikNu5c
+
 # CONCLUSION
 
 In conclusion, we successfully implemented the filters that we set out to at the start of this project. While the filters are easily  identifiable to the human ear, using more stored data points would greatly increase their effects. However, the Altera DE2-115 was the limiting factor in that regard. 
