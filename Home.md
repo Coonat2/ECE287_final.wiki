@@ -6,6 +6,10 @@ This project was a study in how to apply digital filters to an audio signal. To 
 In signal processing digital filters are often used to manipulate signals that have either been distorted in some way, or that have combined with unwanted signals. Filters are used primarily for audio and image processing, where audio is typically filtered in the frequency domain and imagery in the linear domain. In audio filtering, one can reduce background noise, adjust pitch and volume, amongst other things with relatively simple filters. In the case of imagery, filters produce strikingly different images than the original. For example, edges can be highlighted, colors can be smoothed out to simulate even lighting, etc.  For our project we focused solely on audio processing, implementing four basic audio filters on the Altera DE2-115. Audio was fed into the FPGA and filtered in real time, outputting to a desktop speaker. 
 
 
+## How to use the project
+In order to use the filters on the board, an aux cord should be connected to an audio source and plugged into the LINE-IN port. LINE-OUT should be connected to a speaker. The reset switch is sw17. To start playing audio, set sw1 and sw0 to hight. Then switches sw5,sw4,sw3, and sw2 apply the filters. These filters are Low Pass, High Pass, Comb and Moving Average respectively.
+
+
 
 
 # THE FILTERS
