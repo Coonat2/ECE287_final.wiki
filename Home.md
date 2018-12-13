@@ -56,11 +56,19 @@ Figure 5 - Rough example of a comb filter’s behavior with varying frequency
 
 https://www.youtube.com/watch?v=wuuyLi4-LKc - Low Pass Filter
 
+     As the frequency goes from low to high, the volume follows the pattern seen in figure 2.
+
 https://www.youtube.com/watch?v=RyXpwoTPhI0 - High Pass Filter
+
+     As the frequency goes from low to high, the volume follows the pattern seen in figure 3.
 
 https://www.youtube.com/watch?v=bKye7WEFXHs - Moving Average Filter
 
+     In this test, white noise was played alongside people talking. When the moving average filter is turned on, the white noise is effected, but not the people talking.
+
 https://www.youtube.com/watch?v=CuGZKikNu5c - Comb Filter
+
+     As the frequency goes from low to high, the destructive and constructive pattern seen in figure 5 is shown.
 
 # CONCLUSION
 
